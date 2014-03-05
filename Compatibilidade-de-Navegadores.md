@@ -1,4 +1,4 @@
-Os testes foram feitos com base no seguinte:
+Os testes foram feitos com base nos seguintes parâmetros:
 * projeto **Treino** (https://github.com/demoiselle/behave/tree/master/sample/treino) 
 * rodando apenas a história **acessar-sistema.story**
 * versão **1.3.2-SNAPSHOT** do Demoiselle Behave
