@@ -39,5 +39,5 @@ Os testes foram feitos com base nos seguintes parâmetros:
 
 |                    | Firefox 10.0.5|Firefox 17    | Chrome 27  | 
 | -------------      |-------------  |------------- | -----      | 
-| Driver Default     | Não Testado)  |Não Testado   | -          | 
+| Driver Default     | Não Testado   |Não Testado   | -          | 
 | Chrome Driver 1.26 |         -     |-             |Não Testado |
