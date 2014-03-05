@@ -39,3 +39,6 @@ Os testes foram feitos com base no projeto Treino (https://github.com/demoiselle
 | Driver Default | right-aligned | $1600 | 
 | Driver XX     | centered      |   $12 |
 | Driver XX  | are neat      |    $1 |
+
+**Importante**
+- Para rodar o chrome no Ubuntu 10.04 é preciso utiliza o chromedriver 1.26, pois se utilziar uma mais novo irá dar problema pois precisa ter o Chrome acima da versão 30 para rodar. Link para download: http://chromedriver.storage.googleapis.com/index.html
