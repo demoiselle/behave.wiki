@@ -2,11 +2,11 @@ Os testes foram feitos com base no projeto Treino (https://github.com/demoiselle
 
 ## Windows XP (32-bits)
 
-|               | Firefox XX    | Chrome XX  | Internet Explorer XX |
-| ------------- |-------------| -----| -------- |
-| Driver Default | right-aligned | $1600 |  |
-| Driver XX     | centered      |   $12 | |
-| Driver XX  | are neat      |    $1 | |
+|                               | Firefox XX  | Chrome XX  | Internet Explorer XX |
+| -------------                 |-------------| -----      |             -------- |
+| Driver Default                |Não Testado  |-           | -                    |
+| Chrome Driver 1.29            |-            |Não Testado | -                    |
+| Internet Explorer Driver 2.33 |-            |-           | Não Testado          |
 
 ## Ubuntu Linux 10.04 (32-bits)
 
