@@ -25,7 +25,7 @@ Os testes foram feitos com base nos seguintes parâmetros:
 
 ### Ubuntu Linux 12.04 (32-bits)
 
-|                    | Firefox 10.0.5|Firefox 17    | Chrome 27  | 
-| -------------      |-------------  |------------- | -----      | 
-| Driver Default     | Não Testado   |Não Testado   | -          | 
-| Chrome Driver 2.29 |         -     |-             |Não Testado |
+|                    | Firefox 27.0.1 | Chrome 27   | 
+| -------------      |-------------   | -----       | 
+| Driver Default     |Testado (OK)    | -           | 
+| Chrome Driver 2.29 |-               |Testado (OK) |
