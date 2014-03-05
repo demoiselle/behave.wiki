@@ -8,7 +8,7 @@ Os testes foram feitos com base nos seguintes parâmetros:
 |                               | Firefox 12  | Firefox 27.0.1  | Chrome 33       | Internet Explorer 8 |
 | -------------                 |-------------|-------------    | -----           |             --------|
 | Driver Default                |Testado (OK) |Testado (OK)     |-                | -                   |
-| Chrome Driver 1.29            |-            |-                |Testado (OK)     | -                   |
+| Chrome Driver 2.29            |-            |-                |Testado (OK)     | -                   |
 | Internet Explorer Driver 2.33 |-            |-                |-                | Testado (OK)        |
 
 ### Ubuntu Linux 10.04 (32-bits)
@@ -16,16 +16,16 @@ Os testes foram feitos com base nos seguintes parâmetros:
 |                    | Firefox 10.0.5|Chrome 27        | 
 | -------------      |-------------  |-----            | 
 | Driver Default     | Testado (OK)  | -               | 
-| Chrome Driver 1.26 |         -     |Testado (OK)     |
+| Chrome Driver 2.26 |         -     |Testado (OK)     |
 
 ***
 **Comentários Importantes**
 
-1. Para rodar o chrome no Ubuntu 10.04 é preciso utiliza o chromedriver 1.26, pois se utilizar um driver mais novo irá dar problema pois precisa ter o Chrome acima da versão 30 para rodar e o Google não da mais suporte a versão 10.04 do Ubuntu. Link para download: http://chromedriver.storage.googleapis.com/index.html
+1. Para rodar o chrome no Ubuntu 10.04 é preciso utiliza o chromedriver 2.26, pois se utilizar um driver mais novo irá dar problema pois precisa ter o Chrome acima da versão 30 para rodar e o Google não da mais suporte a versão 10.04 do Ubuntu. Link para download: http://chromedriver.storage.googleapis.com/index.html
 
 ### Ubuntu Linux 12.04 (32-bits)
 
 |                    | Firefox 10.0.5|Firefox 17    | Chrome 27  | 
 | -------------      |-------------  |------------- | -----      | 
 | Driver Default     | Não Testado   |Não Testado   | -          | 
-| Chrome Driver 1.26 |         -     |-             |Não Testado |
+| Chrome Driver 2.29 |         -     |-             |Não Testado |
