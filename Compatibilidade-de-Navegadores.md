@@ -10,9 +10,9 @@ Os testes foram feitos com base no projeto Treino (https://github.com/demoiselle
 
 ## Ubuntu Linux 10.04 (32-bits)
 
-|                    | Firefox 10.0.5|Firefox 17    | Chrome XX  | 
-| -------------      |-------------  |------------- | -----      | 
-| Driver Default     | Testado (OK)  |Não Testado   | -          | 
+|                    | Firefox 10.0.5|Firefox 17    | Chrome 27       | 
+| -------------      |-------------  |------------- | -----           | 
+| Driver Default     | Testado (OK)  |Não Testado   | -               | 
 | Chrome Driver 1.26 |         -     |-             |_Testado (ERRO)_ |
 
 **Importante**
