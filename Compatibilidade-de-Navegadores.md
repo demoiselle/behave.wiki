@@ -18,10 +18,10 @@ Os testes foram feitos com base nos seguintes parâmetros:
 
 ### Ubuntu Linux 10.04 (32-bits)
 
-|                    | Firefox 10.0.5|Firefox 17    | Chrome 27       | 
-| -------------      |-------------  |------------- | -----           | 
-| Driver Default     | Testado (OK)  |Não Testado   | -               | 
-| Chrome Driver 1.26 |         -     |-             |_Testado (Erro 1)_ |
+|                    | Firefox 10.0.5|Chrome 27        | 
+| -------------      |-------------  |-----            | 
+| Driver Default     | Testado (OK)  | -               | 
+| Chrome Driver 1.26 |         -     |Testado (OK)     |
 
 ***
 **Erros**
@@ -33,7 +33,7 @@ Os testes foram feitos com base nos seguintes parâmetros:
 
 1. Para rodar o chrome no Ubuntu 10.04 é preciso utiliza o chromedriver 1.26, pois se utilizar um driver mais novo irá dar problema pois precisa ter o Chrome acima da versão 30 para rodar e o Google não da mais suporte a versão 10.04 do Ubuntu. Link para download: http://chromedriver.storage.googleapis.com/index.html
 
-2. O Erro 1 parece estar relacionado a enviar os Keys.XXX, pois se retirar isso do sendKeysWithTries ele funciona!
+2. O Erro 1 estava relacionado a enviar o Keys.CANCEL, foi alterado para Keys.ESCAPE
 
 ### Ubuntu Linux 12.04 (32-bits)
 
