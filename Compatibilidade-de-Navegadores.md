@@ -41,3 +41,10 @@ Os testes foram feitos com base no projeto Treino (https://github.com/demoiselle
 
 **Importante**
 - Para rodar o chrome no Ubuntu 10.04 é preciso utiliza o chromedriver 1.26, pois se utilizar um driver mais novo irá dar problema pois precisa ter o Chrome acima da versão 30 para rodar. Link para download: http://chromedriver.storage.googleapis.com/index.html
+
+## Ubuntu Linux 12.04 (32-bits)
+
+|                    | Firefox 10.0.5|Firefox 17    | Chrome XX  | 
+| -------------      |-------------  |------------- | -----      | 
+| Driver Default     | Não Testado)  |Não Testado   | -          | 
+| Chrome Driver 1.26 |         -     |-             |Não Testado |
