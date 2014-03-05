@@ -5,11 +5,11 @@ Os testes foram feitos com base nos seguintes parâmetros:
 
 ### Windows XP (32-bits)
 
-|                               | Firefox XX  | Chrome XX  | Internet Explorer XX |
-| -------------                 |-------------| -----      |             -------- |
-| Driver Default                |Não Testado  |-           | -                    |
-| Chrome Driver 1.29            |-            |Não Testado | -                    |
-| Internet Explorer Driver 2.33 |-            |-           | Não Testado          |
+|                               | Firefox 12  | Firefox 12  | Chrome XX  | Internet Explorer XX |
+| -------------                 |-------------|-------------| -----      |             -------- |
+| Driver Default                |Testado (OK) |Não Testado  |-           | -                    |
+| Chrome Driver 1.29            |-            |-            |Não Testado | -                    |
+| Internet Explorer Driver 2.33 |-            |-            |-           | Não Testado          |
 
 ### Ubuntu Linux 10.04 (32-bits)
 
