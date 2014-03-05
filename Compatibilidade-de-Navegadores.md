@@ -5,11 +5,11 @@ Os testes foram feitos com base nos seguintes parâmetros:
 
 ### Windows XP (32-bits)
 
-|                               | Firefox 12  | Firefox 27.0.1  | Chrome 33  | Internet Explorer XX |
-| -------------                 |-------------|-------------    | -----      |             -------- |
-| Driver Default                |Testado (OK) |Testado (OK)     |-           | -                    |
-| Chrome Driver 1.29            |-            |-                |Testado (Erro 1) | -                    |
-| Internet Explorer Driver 2.33 |-            |-                |-           | Não Testado          |
+|                               | Firefox 12  | Firefox 27.0.1  | Chrome 33       | Internet Explorer 8 |
+| -------------                 |-------------|-------------    | -----           |             --------|
+| Driver Default                |Testado (OK) |Testado (OK)     |-                | -                   |
+| Chrome Driver 1.29            |-            |-                |Testado (Erro 1) | -                   |
+| Internet Explorer Driver 2.33 |-            |-                |-                | Testado (OK)        |
 
 ***
 **Erros**
