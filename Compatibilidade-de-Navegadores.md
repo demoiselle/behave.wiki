@@ -8,13 +8,8 @@ Os testes foram feitos com base nos seguintes parâmetros:
 |                               | Firefox 12  | Firefox 27.0.1  | Chrome 33       | Internet Explorer 8 |
 | -------------                 |-------------|-------------    | -----           |             --------|
 | Driver Default                |Testado (OK) |Testado (OK)     |-                | -                   |
-| Chrome Driver 1.29            |-            |-                |Testado (Erro 1) | -                   |
+| Chrome Driver 1.29            |-            |-                |Testado (OK)     | -                   |
 | Internet Explorer Driver 2.33 |-            |-                |-                | Testado (OK)        |
-
-***
-**Erros**
-
-1. Caused by: org.openqa.selenium.WebDriverException: unknown error: unknown WebDriver key(57345) at string index (13) / (Session info: chrome=33.0.1750.146) / (Driver info: chromedriver=2.9.248315,platform=Windows NT 5.1 SP3 x86) (WARNING: The server did not provide any stacktrace information). Issue criada no site do Chrome Driver: http://code.google.com/p/chromedriver/issues/detail?id=35
 
 ### Ubuntu Linux 10.04 (32-bits)
 
