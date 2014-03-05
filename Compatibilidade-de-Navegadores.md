@@ -1,37 +1,40 @@
-## Windows (32-bits)
+## Windows XP (32-bits)
 
-### Firefox
-Funcionamento normal.
+|               | Firefox XX    | Chrome XX  | Internet Explorer XX |
+| ------------- |-------------| -----| -------- |
+| Driver Default | right-aligned | $1600 |  |
+| Driver XX     | centered      |   $12 | |
+| Driver XX  | are neat      |    $1 | |
 
-### Chrome
-?
+## Windows XP (64-bits)
 
-### Internet Explorer
-?
+|               | Firefox XX    | Chrome XX  | Internet Explorer XX |
+| ------------- |-------------| -----| -------- |
+| Driver Default | right-aligned | $1600 |  |
+| Driver XX     | centered      |   $12 | |
+| Driver XX  | are neat      |    $1 | |
 
-## Windows (64-bits)
+## Windows 7 (32-bits)
 
-### Firefox
-Funcionamento normal.
+|               | Firefox XX    | Chrome XX  | Internet Explorer XX |
+| ------------- |-------------| -----| -------- |
+| Driver Default | right-aligned | $1600 |  |
+| Driver XX     | centered      |   $12 | |
+| Driver XX  | are neat      |    $1 | |
 
-### Chrome
-?
+## Windows 7 (64-bits)
 
-### Internet Explorer
-?
+|               | Firefox XX    | Chrome XX  | Internet Explorer XX |
+| ------------- |-------------| -----| -------- |
+| Driver Default | right-aligned | $1600 |  |
+| Driver XX     | centered      |   $12 | |
+| Driver XX  | are neat      |    $1 | |
 
-## Linux (32-bits)
+## Ubuntu Linux 10.04 (32-bits)
 
-### Firefox
-Funcionamento normal.
+|               | Firefox XX    | Chrome XX  | 
+| ------------- |-------------| -----| 
+| Driver Default | right-aligned | $1600 | 
+| Driver XX     | centered      |   $12 |
+| Driver XX  | are neat      |    $1 |
 
-### Chrome
-?
-
-## Linux (64-bits)
-
-### Firefox
-Funcionamento normal.
-
-### Chrome
-?
