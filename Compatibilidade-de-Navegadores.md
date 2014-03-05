@@ -1,4 +1,7 @@
-Os testes foram feitos com base no projeto Treino (https://github.com/demoiselle/behave/tree/master/sample/treino) rodando apenas a história **acessar-sistema.story**.
+Os testes foram feitos com base no seguinte:
+* projeto Treino (https://github.com/demoiselle/behave/tree/master/sample/treino) 
+* rodando apenas a história **acessar-sistema.story**
+* versão 1.3.2-SNAPSHOT do Demoiselle Behave
 
 ## Windows XP (32-bits)
 
