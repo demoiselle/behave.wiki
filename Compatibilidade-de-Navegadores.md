@@ -1,37 +1,37 @@
-# Windows (32-bits)
+## Windows (32-bits)
 
-## Firefox
+### Firefox
 Funcionamento normal.
 
-## Chrome
+### Chrome
 ?
 
-## Internet Explorer
+### Internet Explorer
 ?
 
-# Windows (64-bits)
+## Windows (64-bits)
 
-## Firefox
+### Firefox
 Funcionamento normal.
 
-## Chrome
+### Chrome
 ?
 
-## Internet Explorer
+### Internet Explorer
 ?
 
-# Linux (32-bits)
+## Linux (32-bits)
 
-## Firefox
+### Firefox
 Funcionamento normal.
 
-## Chrome
+### Chrome
 ?
 
-# Linux (64-bits)
+## Linux (64-bits)
 
-## Firefox
+### Firefox
 Funcionamento normal.
 
-## Chrome
+### Chrome
 ?
