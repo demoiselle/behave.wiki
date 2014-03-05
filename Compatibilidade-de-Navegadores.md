@@ -15,13 +15,15 @@ Os testes foram feitos com base no projeto Treino (https://github.com/demoiselle
 | Driver Default     | Testado (OK)  |Não Testado   | -               | 
 | Chrome Driver 1.26 |         -     |-             |_Testado (Erro 1)_ |
 
-**Comentários Importantes**
-
-1. Para rodar o chrome no Ubuntu 10.04 é preciso utiliza o chromedriver 1.26, pois se utilizar um driver mais novo irá dar problema pois precisa ter o Chrome acima da versão 30 para rodar. Link para download: http://chromedriver.storage.googleapis.com/index.html
-
+***
 **Erros**
 
 1. O erro que ocorre com o Chrome no driver com 1.26 esta possivelmente relacionado a não conseguirmos setar o timeout do loading das páginas, e consequentemente ele envia o comando SendKeys antes de carregar a página. Link relacionado: http://code.google.com/p/chromedriver/issues/detail?id=9
+
+***
+**Comentários Importantes**
+
+1. Para rodar o chrome no Ubuntu 10.04 é preciso utiliza o chromedriver 1.26, pois se utilizar um driver mais novo irá dar problema pois precisa ter o Chrome acima da versão 30 para rodar. Link para download: http://chromedriver.storage.googleapis.com/index.html
 
 ## Ubuntu Linux 12.04 (32-bits)
 
