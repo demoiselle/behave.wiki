@@ -3,7 +3,7 @@ Os testes foram feitos com base nos seguintes parâmetros:
 * rodando apenas a história **acessar-sistema.story**
 * versão **1.3.2-SNAPSHOT** do Demoiselle Behave
 
-## Windows XP (32-bits)
+### Windows XP (32-bits)
 
 |                               | Firefox XX  | Chrome XX  | Internet Explorer XX |
 | -------------                 |-------------| -----      |             -------- |
@@ -11,7 +11,7 @@ Os testes foram feitos com base nos seguintes parâmetros:
 | Chrome Driver 1.29            |-            |Não Testado | -                    |
 | Internet Explorer Driver 2.33 |-            |-           | Não Testado          |
 
-## Ubuntu Linux 10.04 (32-bits)
+### Ubuntu Linux 10.04 (32-bits)
 
 |                    | Firefox 10.0.5|Firefox 17    | Chrome 27       | 
 | -------------      |-------------  |------------- | -----           | 
@@ -28,7 +28,7 @@ Os testes foram feitos com base nos seguintes parâmetros:
 
 1. Para rodar o chrome no Ubuntu 10.04 é preciso utiliza o chromedriver 1.26, pois se utilizar um driver mais novo irá dar problema pois precisa ter o Chrome acima da versão 30 para rodar e o Google não da mais suporte a versão 10.04 do Ubuntu. Link para download: http://chromedriver.storage.googleapis.com/index.html
 
-## Ubuntu Linux 12.04 (32-bits)
+### Ubuntu Linux 12.04 (32-bits)
 
 |                    | Firefox 10.0.5|Firefox 17    | Chrome 27  | 
 | -------------      |-------------  |------------- | -----      | 
