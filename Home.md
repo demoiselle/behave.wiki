@@ -2,4 +2,4 @@ Welcome to the dbehave wiki!
 
 [Cenários do tipo exemplo](CenarioTipoExemplo)
 
-[Compatibilidade de Navegadores](CompatibilidadeNavegadores)
+[Compatibilidade de Navegadores](Compatibilidade-de-Navegadores)
