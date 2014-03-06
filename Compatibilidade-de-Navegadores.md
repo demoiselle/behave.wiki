@@ -13,7 +13,7 @@ Os testes foram feitos com base nos seguintes parâmetros:
 
 ### Ubuntu Linux 10.04 (32-bits)
 
-|                    | Firefox 10.0.5|Chrome 25        |Chromium 27      | 
+|                    | Firefox 10.0.5|Chrome 27        |Chromium 25      | 
 | -------------      |-------------  |-----            |-----            | 
 | Driver Default     | Testado (OK)  | -               | -               | 
 | Chrome Driver 2.26 |         -     |Testado (OK)     |Testado (OK)     |
