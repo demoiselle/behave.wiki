@@ -29,3 +29,10 @@ Os testes foram feitos com base nos seguintes parâmetros:
 | -------------      |-------------   | -----       | 
 | Driver Default     |Testado (OK)    | -           | 
 | Chrome Driver 2.29 |-               |Testado (OK) |
+
+### Windows 7 (64-bits)
+
+|                    | Firefox 10.0.5 | Chrome 33   | 
+| -------------      |-------------   | -----       | 
+| Driver Default     |Testado (OK)    | -           | 
+| Chrome Driver 2.29 |-               |Testado (OK) |
