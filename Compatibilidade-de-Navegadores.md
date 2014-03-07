@@ -36,7 +36,5 @@ Os testes foram feitos com base nos seguintes parâmetros:
 | -------------                           |-------------   | -----       |             --------| 
 | Driver Default                          |Testado (OK)    | -           | -                   | 
 | Chrome Driver 2.29 (32-bits)            |-               |Testado (OK) | -                   |
-| Internet Explorer Driver 2.39 (32-bits) |-               |-            | Testado (OK)        |
-| Internet Explorer Driver 2.39 (64-bits) |-               |-            | Testado (OK)        |
 | Internet Explorer Driver 2.40 (32-bits) |-               |-            | Testado (OK)        |
 | Internet Explorer Driver 2.40 (64-bits) |-               |-            | Testado (OK)        |
