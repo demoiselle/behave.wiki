@@ -38,3 +38,14 @@ Os testes foram feitos com base nos seguintes parâmetros:
 | Chrome Driver 2.29 (32-bits)            |-               |Testado (OK) | -                   | -                   | -                   | -                   |
 | Internet Explorer Driver 2.40 (32-bits) |-               |-            | Testado (Erro Loop) | Testado (Erro Loop) | Testado (Erro Loop) | Testado (Erro Loop) |
 | Internet Explorer Driver 2.40 (64-bits) |-               |-            | Testado (Erro Loop) | Testado (Erro Loop) | Testado (Erro Loop) | Testado (Erro Loop) |
+
+***
+**Comentários Importantes**
+
+O erro acima refere-se nas várias tentativas de preenchimento do campo usuário na aplicação treino.
+
+Foram testados também várias versões do Internet Explorer Driver (2.33 - 2.40).
+
+Criando uma projeto exemplo usando o "archetype" selenium, a aplicação funciona normalmente nas diversas versões do Internet Explorer Driver.
+
+Mas na versão Internet Explorer Driver 64-bits, o tempo levado para preenchimento de campos está muito alto (cerca de 1 segundo para cada letra na entrada de informação no campo)
