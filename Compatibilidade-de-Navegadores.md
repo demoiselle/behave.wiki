@@ -32,9 +32,9 @@ Os testes foram feitos com base nos seguintes parâmetros:
 
 ### Windows 7 (64-bits)
 
-|                                         | Firefox 10.0.5 | Chrome 33   | Internet Explorer 9 | 
-| -------------                           |-------------   | -----       |             --------| 
-| Driver Default                          |Testado (OK)    | -           | -                   | 
-| Chrome Driver 2.29 (32-bits)            |-               |Testado (OK) | -                   |
-| Internet Explorer Driver 2.40 (32-bits) |-               |-            | Testado (OK)        |
-| Internet Explorer Driver 2.40 (64-bits) |-               |-            | Testado (OK)        |
+|                                         | Firefox 10.0.5 | Chrome 33   | Internet Explorer 8  Internet Explorer 9 | Internet Explorer 11 |   
+| -------------                           |-------------   | -----       |             --------|             --------|             --------| 
+| Driver Default                          |Testado (OK)    | -           | Testado (Erro Loop) | Testado (Erro Loop) | Testado (Erro Loop) |
+| Chrome Driver 2.29 (32-bits)            |-               |Testado (OK) | Testado (Erro Loop) | Testado (Erro Loop) | Testado (Erro Loop) |
+| Internet Explorer Driver 2.40 (32-bits) |-               |-            | Testado (Erro Loop) | Testado (Erro Loop) | Testado (Erro Loop) |
+| Internet Explorer Driver 2.40 (64-bits) |-               |-            | Testado (Erro Loop) | Testado (Erro Loop) | Testado (Erro Loop) |
