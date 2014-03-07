@@ -42,7 +42,7 @@ Os testes foram feitos com base nos seguintes parâmetros:
 ***
 **Comentários Importantes**
 
-O erro acima refere-se nas várias tentativas de preenchimento do campo usuário na aplicação treino.
+O erro acima refere-se nas várias tentativas de preenchimento do campo "usuário" na aplicação treino (preenche o texto, verifica e apaga).
 
 Foram testados também várias versões do Internet Explorer Driver (2.33 - 2.40).
 
