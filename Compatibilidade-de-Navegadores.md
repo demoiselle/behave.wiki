@@ -1,6 +1,6 @@
 Os testes foram feitos com base nos seguintes parâmetros:
 * projeto **Treino** (https://github.com/demoiselle/behave/tree/master/sample/treino) 
-* rodando apenas a história **acessar-sistema.story**
+* rodando apenas a história **acessar-sistema-testes.story**
 * versão **1.3.2-SNAPSHOT** do Demoiselle Behave
 
 ### Windows XP (32-bits)
@@ -36,16 +36,6 @@ Os testes foram feitos com base nos seguintes parâmetros:
 | -------------                           |-------------   | -----       |             --------|             --------|             --------|             --------| 
 | Driver Default                          |Testado (OK)    | -           | -                   | -                   | -                   | -                   |
 | Chrome Driver 2.29 (32-bits)            |-               |Testado (OK) | -                   | -                   | -                   | -                   |
-| Internet Explorer Driver 2.40 (32-bits) |-               |-            | Testado (Erro Loop) | Testado (Erro Loop) | Testado (Erro Loop) | Testado (Erro Loop) |
-| Internet Explorer Driver 2.40 (64-bits) |-               |-            | Testado (Erro Loop) | Testado (Erro Loop) | Testado (Erro Loop) | Testado (Erro Loop) |
+| Internet Explorer Driver 2.40 (32-bits) |-               |-            | Testado (OK)        | Testado (OK)        | Testado (OK)        | Testado (OK)        |
+| Internet Explorer Driver 2.40 (64-bits) |-               |-            | Testado (OK)        | Testado (OK)        | Testado (OK)        | Testado (OK)        |
 
-***
-**Comentários Importantes**
-
-O erro acima refere-se nas várias tentativas de preenchimento do campo "usuário" na aplicação treino (preenche o texto, verifica e apaga).
-
-Foram testados também várias versões do Internet Explorer Driver (2.33 - 2.40).
-
-Criando uma projeto exemplo usando o "archetype" selenium, a aplicação funciona normalmente nas diversas versões do Internet Explorer Driver.
-
-Mas na versão Internet Explorer Driver 64-bits, o tempo levado para preenchimento de campos está muito alto (cerca de 1 segundo para cada letra na entrada de informação no campo)
