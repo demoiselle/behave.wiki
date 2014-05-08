@@ -25,10 +25,10 @@ Os testes foram feitos com base nos seguintes parâmetros:
 
 ### Ubuntu Linux 12.04 (32-bits)
 
-|                    | Firefox 27.0.1 | Chrome 27   | 
-| -------------      |-------------   | -----       | 
-| Driver Default     |Testado (OK)    | -           | 
-| Chrome Driver 2.29 |-               |Testado (OK) |
+|                    | Firefox 27.0.1 | Firefox 29.0 | Chrome 27   | 
+| -------------      |-------------   |-------------   | -----       | 
+| Driver Default     |Testado (OK)    |Testado (Incompatível)    | -           | 
+| Chrome Driver 2.29 |-               |-               |Testado (OK) |
 
 ### Windows 7 (64-bits)
 
@@ -39,3 +39,8 @@ Os testes foram feitos com base nos seguintes parâmetros:
 | Internet Explorer Driver 2.40 (32-bits) |-               |-            | Testado (OK)        | Testado (OK)        | Testado (OK)        | Testado (OK)        |
 | Internet Explorer Driver 2.40 (64-bits) |-               |-            | Testado (OK)        | Testado (OK)        | Testado (OK)        | Testado (OK)        |
 
+### Windows 8 Server (64-bits)
+
+|                                         | Firefox 17.0   | Firefox 29.0   |
+| -------------                           |-------------   |-------------   |
+| Driver Default                          |Testado (OK)    |Testado (Incompatível)    |
