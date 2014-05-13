@@ -27,7 +27,7 @@ Os testes foram feitos com base nos seguintes parâmetros:
 
 |                    | Firefox 27.0.1 | Firefox 29.0 | Chrome 27   | 
 | -------------      |-------------   |-------------   | -----       | 
-| Driver Default     |Testado (OK)    |Testado (Incompatível)    | -           | 
+| Driver Default     |Testado (OK)    |Testado (OK)    | -           | 
 | Chrome Driver 2.29 |-               |-               |Testado (OK) |
 
 ### Windows 7 (64-bits)
@@ -43,4 +43,4 @@ Os testes foram feitos com base nos seguintes parâmetros:
 
 |                                         | Firefox 17.0   | Firefox 29.0   |
 | -------------                           |-------------   |-------------   |
-| Driver Default                          |Testado (OK)    |Testado (Incompatível)    |
+| Driver Default                          |Testado (OK)    |Testado (OK)    |
