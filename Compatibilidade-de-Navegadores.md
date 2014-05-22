@@ -34,10 +34,10 @@ Os testes foram feitos com base nos seguintes parâmetros:
 
 |                                         | Firefox 10.0.5 | Firefox 10.0.5 | Chrome 33   | Internet Explorer 8 | Internet Explorer 9 | Internet Explorer 10 | Internet Explorer 11 |   
 | -------------                           |-------------   |-------------   | -----       |             --------|             --------|             --------|             --------| 
-| Driver Default                          |Testado (OK)    | -           | -                   | -                   | -                   | -                   |
-| Chrome Driver 2.29 (32-bits)            |-               |Testado (OK) | -                   | -                   | -                   | -                   |
-| Internet Explorer Driver 2.40 (32-bits) |-               |-            | Testado (OK)        | Testado (OK)        | Testado (OK)        | Testado (OK)        |
-| Internet Explorer Driver 2.40 (64-bits) |-               |-            | Testado (OK)        | Testado (OK)        | Testado (OK)        | Testado (OK)        |
+| Driver Default                          |Testado (OK)    |Testado (OK)    | -           | -                   | -                   | -                   | -                   |
+| Chrome Driver 2.29 (32-bits)            |-               |-               |Testado (OK) | -                   | -                   | -                   | -                   |
+| Internet Explorer Driver 2.40 (32-bits) |-               |-               |-            | Testado (OK)        | Testado (OK)        | Testado (OK)        | Testado (OK)        |
+| Internet Explorer Driver 2.40 (64-bits) |-               |-               |-            | Testado (OK)        | Testado (OK)        | Testado (OK)        | Testado (OK)        |
 
 ### Windows 8 Server (64-bits)
 
