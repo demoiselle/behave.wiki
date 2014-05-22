@@ -32,7 +32,7 @@ Os testes foram feitos com base nos seguintes parâmetros:
 
 ### Windows 7 (64-bits)
 
-|                                         | Firefox 10.0.5 | Firefox 10.0.5 | Chrome 33   | Internet Explorer 8 | Internet Explorer 9 | Internet Explorer 10 | Internet Explorer 11 |   
+|                                         | Firefox 10.0.5 | Firefox 17.0.2 | Chrome 33   | Internet Explorer 8 | Internet Explorer 9 | Internet Explorer 10 | Internet Explorer 11 |   
 | -------------                           |-------------   |-------------   | -----       |             --------|             --------|             --------|             --------| 
 | Driver Default                          |Testado (OK)    |Testado (OK)    | -           | -                   | -                   | -                   | -                   |
 | Chrome Driver 2.29 (32-bits)            |-               |-               |Testado (OK) | -                   | -                   | -                   | -                   |
