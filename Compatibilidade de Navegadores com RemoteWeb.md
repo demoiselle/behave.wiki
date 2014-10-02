@@ -1,3 +1,29 @@
+Esta página tem como objetivo auxiliar na identificação de erros decorrentes da utilização do WebRemote, que é um componente do WebDriver que permite executar testes em máquinas remotamente.
+
+***
+Código de execução o teste em Java:
+
+```java
+@Test
+public void testFrames() {
+
+	PropertiesLoaderUtil.getInstance().getProperties().put("behave.runner.screen.remote.name", "firefox");
+	eng.addSteps(new MySteps());
+	eng.run("/stories");
+
+	PropertiesLoaderUtil.getInstance().getProperties().put("behave.runner.screen.remote.name", "chrome");
+	eng.addSteps(new MySteps());
+	eng.run("/stories");
+
+	PropertiesLoaderUtil.getInstance().getProperties().put("behave.runner.screen.remote.name", "internetExplorer");
+	eng.addSteps(new MySteps());
+	eng.run("/stories");
+
+}
+```
+
+***
+
 Os testes foram feitos com base nos seguintes parâmetros:
 * versão **1.4.0-SNAPSHOT (01/10/2014)** do Demoiselle Behave
 * todos os testes são rodados pelo menos 3 vezes
