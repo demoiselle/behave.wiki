@@ -47,3 +47,7 @@ Os testes foram feitos com base nos seguintes parâmetros:
 *1 problemas com a rede do Serpro impediram os testes, eles serão realizados em outro momento oportuno
 
 *2 a interface do Google muda da acordo com o navegador que o usuário esta acessando, sendo que no Internet Explorer 8 ele tem um comportamento totalmente diferente do que ocorre no FF e Chrome.
+
+***
+
+O principal problema com o Chrome esta relacionado ao seguinte link: https://sites.google.com/a/chromium.org/chromedriver/help/clicking-issues
