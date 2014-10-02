@@ -51,3 +51,5 @@ Os testes foram feitos com base nos seguintes parâmetros:
 ***
 
 O principal problema com o Chrome esta relacionado ao seguinte link: https://sites.google.com/a/chromium.org/chromedriver/help/clicking-issues
+
+http://code.google.com/p/selenium/issues/detail?id=2766
