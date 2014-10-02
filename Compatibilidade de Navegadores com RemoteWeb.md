@@ -8,7 +8,7 @@ Os testes foram feitos com base nos seguintes parâmetros:
 | -------------         |-------------    | -----           |             --------|
 | sample/mix            |*1               |*1               |*1                   |
 | sample/search-google  |OK               |OK               |Erro *2              |
-| treino                |-                |-                |-                    |
+| treino                |OK               |-                |-                    |
 
 *1 problemas com a rede do Serpro impediram os testes, eles serão realizados em outro momento oportuno
 
