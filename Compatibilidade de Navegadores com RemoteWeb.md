@@ -6,7 +6,8 @@ Os testes foram feitos com base nos seguintes parâmetros:
 
 |                       | Firefox 32.0.3  | Chrome 37       | Internet Explorer 8 |
 | -------------         |-------------    | -----           |             --------|
-| sample/mix            |-                |-                | -                   |
-| sample/search-google  |-                |-                | -                   |
+| sample/mix            |-                |-                |-                    |
+| sample/search-google  |OK               |OK               |Não OK*              |
 | treino                |-                |-                |-                    |
 
+* a interface do Google muda da acordo com o navegador que o usuário esta acessando, sendo que no Internet Explorer 8 ele tem um comportamento totalmente diferente do que ocorre no FF e Chrome.
