@@ -42,11 +42,13 @@ Os testes foram feitos com base nos seguintes parâmetros:
 | -------------         |-------------    | -----           |             --------|
 | sample/mix            |*1               |*1               |*1                   |
 | sample/search-google  |OK               |OK               |Erro *2              |
-| treino                |OK               |-                |-                    |
+| treino                |OK *3            |OK *3            |OK *3                |
 
 *1 problemas com a rede do Serpro impediram os testes, eles serão realizados em outro momento oportuno
 
 *2 a interface do Google muda da acordo com o navegador que o usuário esta acessando, sendo que no Internet Explorer 8 ele tem um comportamento totalmente diferente do que ocorre no FF e Chrome.
+
+*3 foi modificado o código com uma solução de contorno no commit https://github.com/demoiselle/behave/commit/586074058684a1ced0fb245d50f505d6197c8a3b para que o click em testes remotos funcionem
 
 ***
 
