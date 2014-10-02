@@ -1,6 +1,14 @@
 Esta página tem como objetivo auxiliar na identificação de erros decorrentes da utilização do WebRemote, que é um componente do WebDriver que permite executar testes em máquinas remotamente.
 
 ***
+
+Comando de prompt do Windows utilizado para iniciar o Selenium Server Standalone:
+
+```
+java -Dwebdriver.chrome.driver=C:\Users\serpro\Downloads\Drivers\chromedriver.exe -Dwebdriver.ie.driver=C:\Users\serpro\Downloads\Drivers\IEDriverServer.exe -jar C:\Users\serpro\Downloads\Drivers\selenium-server-standalone-2.43.0.jar
+```
+
+***
 Código de execução o teste em Java:
 
 ```java
