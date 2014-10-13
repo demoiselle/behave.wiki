@@ -23,7 +23,7 @@ Driver Internet Explorer: http://selenium-release.storage.googleapis.com/2.43/IE
 Comando de prompt do Windows/Linux utilizado para iniciar o Selenium Server Standalone:
 
 ```
-java -Dwebdriver.chrome.driver=C:\Drivers\chromedriver.exe -Dwebdriver.ie.driver=C:\Drivers\IEDriverServer.exe -jar C:\Drivers\selenium-server-standalone-2.43.1.jar
+java -Dwebdriver.chrome.driver=C:\CAMINHO\chromedriver.exe -Dwebdriver.ie.driver=C:\CAMINHO\IEDriverServer.exe -jar C:\Drivers\selenium-server-standalone-2.43.1.jar
 ```
 
 No Linux não é necessário passar o parâmetro _webdriver.ie.driver_.
