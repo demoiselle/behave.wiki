@@ -19,11 +19,11 @@ No Linux não é necessário passar o parâmetro _webdriver.ie.driver_.
 ## Linux
 ### Arquivos Necessários (Downloads)
 
-Driver para o Chrome: http://chromedriver.storage.googleapis.com/2.9/chromedriver_linux32.zip
+Driver Chrome: http://chromedriver.storage.googleapis.com/2.9/chromedriver_linux32.zip
 
 ## Windows
 ### Arquivos Necessários (Downloads)
 
-Driver para o Chrome: http://chromedriver.storage.googleapis.com/2.9/chromedriver_win32.zip
+Driver Chrome: http://chromedriver.storage.googleapis.com/2.9/chromedriver_win32.zip
 
-Driver para o Internet Explorer: http://selenium-release.storage.googleapis.com/2.43/IEDriverServer_Win32_2.43.0.zip
+Driver Internet Explorer: http://selenium-release.storage.googleapis.com/2.43/IEDriverServer_Win32_2.43.0.zip
