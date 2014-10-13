@@ -6,19 +6,19 @@ Requisitos para execução do Servidor:
 * navegador (Firefox, Chrome e Internet Explorer) instalados na máquina
 * JDK
 
-## Linux
+# Linux
 ### Arquivos Necessários (Downloads)
 
 Driver Chrome: http://chromedriver.storage.googleapis.com/2.9/chromedriver_linux32.zip
 
-## Windows
+# Windows
 ### Arquivos Necessários (Downloads)
 
 Driver Chrome: http://chromedriver.storage.googleapis.com/2.9/chromedriver_win32.zip
 
 Driver Internet Explorer: http://selenium-release.storage.googleapis.com/2.43/IEDriverServer_Win32_2.43.0.zip
 
-## Execução do Servidor Standalone
+# Execução do Servidor Standalone
 
 Comando de prompt do Windows/Linux utilizado para iniciar o Selenium Server Standalone:
 
