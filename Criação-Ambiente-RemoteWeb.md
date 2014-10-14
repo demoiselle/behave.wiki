@@ -30,6 +30,8 @@ No Linux não é necessário passar o parâmetro _webdriver.ie.driver_.
 
 # Configuração dbehave
 
+Alteração do arquivo behave.properties
+
 ```
 behave.runner.screen.type=RemoteWeb
 behave.runner.screen.remote.name=chrome
