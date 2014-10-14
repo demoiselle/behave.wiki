@@ -27,3 +27,11 @@ java -Dwebdriver.chrome.driver=C:\CAMINHO\chromedriver.exe -Dwebdriver.ie.driver
 ```
 
 No Linux não é necessário passar o parâmetro _webdriver.ie.driver_.
+
+# Configuração dbehave
+
+```
+behave.runner.screen.type=RemoteWeb
+behave.runner.screen.remote.name=chrome
+behave.runner.screen.remote.url=http://localhost:4444/wd/hub
+```
