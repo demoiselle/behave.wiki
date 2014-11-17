@@ -40,7 +40,7 @@ behave.runner.screen.remote.url=http://localhost:4444/wd/hub
 
 # Problemas Conhecidos
 
-exception: "org.openqa.selenium.NoSuchElementException: Finding elements with id"
+## exception: "org.openqa.selenium.NoSuchElementException: Finding elements with id"
 
 Seguir os seguintes passos:
 
