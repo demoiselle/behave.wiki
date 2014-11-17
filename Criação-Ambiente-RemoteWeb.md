@@ -37,3 +37,15 @@ behave.runner.screen.type=RemoteWeb
 behave.runner.screen.remote.name=chrome
 behave.runner.screen.remote.url=http://localhost:4444/wd/hub
 ```
+
+# Problemas Conhecidos
+
+exception: "org.openqa.selenium.NoSuchElementException: Finding elements with id"
+
+Seguir os seguintes passos:
+
+* Todas as zonas devem estar no minimo possível de segurança
+* "Enable Protected Mode" deve ser LIGADO para todas os tipos de zona.
+* You will need to set a registry entry on the target computer so that the driver can maintain a connection to the instance of Internet Explorer it creates. For 32-bit Windows installations, the key you must examine in the registry editor is HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_BFCACHE. For 64-bit Windows installations, the key is HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_BFCACHE. * Please note that the FEATURE_BFCACHE subkey may or may not be present, and should be created if it is not present. Important: Inside this key, create a DWORD value named iexplore.exe with the value of 0.
+* Adicionar o domínio do sistema em Trusted Sites (http e https)
+* Reiniciar a máquina para efetivar as alterações
