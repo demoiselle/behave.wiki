@@ -5,3 +5,5 @@ Welcome to the dbehave wiki!
 [Compatibilidade de Navegadores](Compatibilidade-de-Navegadores)
 
 [Necessidades de Melhoria](Necessidades-Melhoria)
+
+[Como criar novos tipos de elementos](Como-criar-novos-tipos-de-elementos)
