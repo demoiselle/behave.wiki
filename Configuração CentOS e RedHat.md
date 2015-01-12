@@ -6,7 +6,7 @@ yum install xorg-x11-server-Xorg.i686
 
 yum -y groupinstall "X Window System" "Desktop" "Fonts" "General Purpose Desktop" (Demora alguns minutos)
 
-## On your CentOS 6.3 host
+## On your CentOS 6.X host
 
 Follow these steps to set up a CentOS 6.3 host to run headless Selenium tests with Firefox.
 
