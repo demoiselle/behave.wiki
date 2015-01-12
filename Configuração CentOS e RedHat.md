@@ -1,3 +1,7 @@
+Não funcionou!
+
+
+
 yum install Xvfb
 
 yum install firefox
