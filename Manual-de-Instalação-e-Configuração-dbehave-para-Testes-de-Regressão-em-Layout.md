@@ -79,7 +79,7 @@ OS name: "linux" version: "3.2.0-58-generic-pae" arch: "i386" Family: "unix"
 
 Esta sessão descreve como o projeto **dbehave** deve ser configurado para que o teste de regressão rode.
 
-#### Configurações Básicas
+#### Configurações Básicas do *pom.xml*
 
 Esta funcionalidade possui basicamente 2 inclusões no *pom.xml*:
 
@@ -104,7 +104,7 @@ E a outra configuração é a inclusão do plugin maven dentro da tag *build/plu
 		<plugin>
 			<groupId>br.gov.frameworkdemoiselle.component.behave</groupId>
 			<artifactId>demoiselle-behave-regression-report</artifactId>
-			<version>1.5.X</version>				
+			<version>**1.5.X**</version>				
 			<executions>
 				<execution>
 					<phase>test</phase>
@@ -118,13 +118,66 @@ E a outra configuração é a inclusão do plugin maven dentro da tag *build/plu
 </build>
 ```
 
-#### Repositório Local de Imagens
+*Observação: Alterar 1.5.X para a versão corrente do dbehave*
 
-#### Repositório FTP de Imagens
+#### Configurações do behave.properties
+
+##### Configurações Gerais
+
+```
+behave.regression.enabled=true
+behave.regression.types=windows7_FF,windows7_Chrome,windows7_IE9
+behave.regression.defaultType=windows7_FF
+```
+
+Configuração dos Navegadores
+
+```
+behave.regression.linux1204_Firefox.runner.screen.type=MozillaFirefox
+behave.regression.linux1204_Firefox.runner.window.maximize.enabled=true
+
+behave.regression.windows7_IE9.runner.screen.type=RemoteWeb
+behave.regression.windows7_IE9.runner.window.maximize.enabled=true
+behave.regression.windows7_IE9.runner.screen.remote.name=internetExplorer
+behave.regression.windows7_IE9.runner.screen.remote.url=http://127.0.0.1:4449/wd/hub
+
+behave.regression.windows7_Chrome.runner.screen.type=RemoteWeb
+behave.regression.windows7_Chrome.runner.window.maximize.enabled=true
+behave.regression.windows7_Chrome.runner.screen.remote.name=chrome
+behave.regression.windows7_Chrome.runner.screen.remote.url=http://127.0.0.1:4449/wd/hub
+
+behave.regression.windows7_IE11.runner.screen.type=RemoteWeb
+behave.regression.windows7_IE11.runner.window.maximize.enabled=true
+behave.regression.windows7_IE11.runner.screen.remote.name=internetExplorer
+behave.regression.windows7_IE11.runner.screen.remote.url=http://127.0.0.1:44411/wd/hub
+
+behave.regression.windows7_IE10.runner.screen.type=RemoteWeb
+behave.regression.windows7_IE10.runner.window.maximize.enabled=true
+behave.regression.windows7_IE10.runner.screen.remote.name=internetExplorer
+behave.regression.windows7_IE10.runner.screen.remote.url=http://127.0.0.1:44410/wd/hub
+
+behave.regression.windows7_FF.runner.screen.type=RemoteWeb
+behave.regression.windows7_FF.runner.window.maximize.enabled=true
+behave.regression.windows7_FF.runner.screen.remote.name=firefox
+behave.regression.windows7_FF.runner.screen.remote.url=http://127.0.0.1:44410/wd/hub
+```
+
+##### Repositório Local de Imagens
+
+```
+behave.regression.type=local
+behave.regression.url=ftp://10.200.232.34/
+behave.regression.user=guest
+behave.regression.password=guest
+```
+
+##### Repositório FTP de Imagens
 
 #### Adicionando os pontos de comparação
 
-FRASES!
+```jherkins
+Quando tiro um print screen
+```
 
 ## Rodando o Teste de Regressão
 
