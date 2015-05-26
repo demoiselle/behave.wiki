@@ -224,3 +224,5 @@ public void testRegressaoLayout() throws Throwable {
 
 }
 ```
+
+> O relatório só será gerado se, somente se, os testes passarem.
