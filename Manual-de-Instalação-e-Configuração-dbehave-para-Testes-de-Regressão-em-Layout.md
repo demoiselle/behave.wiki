@@ -204,6 +204,8 @@ O resultado final será criado na pasta **/target/dbehave** do seu projeto **dbe
 
 #### Configuração do Teste Unitário
 
+É recomendado que sejam criados novos métodos JUnit com o seguinte código:
+
 ```java
 @Test // Anotação JUnit
 public void testRegressaoLayout() throws Throwable {
