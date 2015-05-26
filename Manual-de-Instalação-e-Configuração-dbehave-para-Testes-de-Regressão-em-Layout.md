@@ -118,7 +118,7 @@ E a outra configuração é a inclusão do plugin maven dentro da tag *build/plu
 </build>
 ```
 
-*Observação: Alterar 1.5.X para a versão corrente do dbehave*
+*Observação: Altere 1.5.X para a versão corrente do dbehave*
 
 #### Configurações do behave.properties
 
