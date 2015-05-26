@@ -192,4 +192,4 @@ Quando tiro um print screen com o nome "NOME DA CAPTURA QUE APARECERÁ NO RELAT�
 
 Mostrar o comando maven e a saída do console e o relatório.
 
-O resultado final será criado na pasta **/target** do seu projeto **dbehave**.
+O resultado final será criado na pasta **/target/dbehave** do seu projeto **dbehave**.
