@@ -203,16 +203,21 @@ O resultado final será criado na pasta **/target/dbehave** do seu projeto **dbe
 #### Configuração do Teste Unitário
 
 ```java
-// Laço de repetição para testar com todos os navagedores
-for (String browser : RegressionConfig.getTypes()) {
-    RegressionConfig.setCurrentType(browser);  // Seleciona o navegador atual
+@Test // Anotação JUnit
+public void testRegressaoLayout() throws Throwable {
 
-    eng.addStoriesReuse("/stories/XXXX.story"); // Histórias de reuso
-    eng.addStories("/stories/XXXXX.story"); // Histórias que irão rodar
+	// Laço de repetição para testar com todos os navagedores
+	for (String browser : RegressionConfig.getTypes()) {
+		RegressionConfig.setCurrentType(browser);  // Seleciona o navegador atual
 
-    eng.addSteps(new MySteps());  // Passos customizados
-    eng.addSteps(new RegressionSteps()); // Passos de captura
+		eng.addStoriesReuse("/stories/XXXX.story"); // Histórias de reuso
+		eng.addStories("/stories/XXXXX.story"); // Histórias que irão rodar
 
-    eng.run();
+		eng.addSteps(new MySteps());  // Passos customizados
+		eng.addSteps(new RegressionSteps()); // Passos de captura
+
+		eng.run();
+	}
+
 }
 ```
