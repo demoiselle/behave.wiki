@@ -180,6 +180,8 @@ behave.regression.type=local
 
 ##### Repositório FTP de Imagens
 
+> Em desenvolvimento
+
 #### Adicionando os pontos de comparação
 
 Para que as novas frases de captura funcionem é necessário adicionar os passos ao dbehave por meio do seguinte comando:
