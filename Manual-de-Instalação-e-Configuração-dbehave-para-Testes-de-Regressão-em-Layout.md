@@ -199,3 +199,20 @@ Quando tiro um print screen com o nome "NOME DA CAPTURA QUE APARECERÁ NO RELAT�
 Mostrar o comando maven e a saída do console e o relatório.
 
 O resultado final será criado na pasta **/target/dbehave** do seu projeto **dbehave**.
+
+#### Configuração do Teste Unitário
+
+```java
+// Laço de repetição para testar com todos os navagedores
+for (String browser : RegressionConfig.getTypes()) {
+    RegressionConfig.setCurrentType(browser);  // Seleciona o navegador atual
+
+    eng.addStoriesReuse("/stories/XXXX.story"); // Histórias de reuso
+    eng.addStories("/stories/XXXXX.story"); // Histórias que irão rodar
+
+    eng.addSteps(new MySteps());  // Passos customizados
+    eng.addSteps(new RegressionSteps()); // Passos de captura
+
+    eng.run();
+}
+```
