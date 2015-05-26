@@ -168,11 +168,12 @@ behave.regression.windows7_FF.runner.screen.remote.url=http://127.0.0.1:44410/wd
 
 ##### Repositório Local de Imagens
 
+Para o repositório local ele irá usar o diretório home do usuário como padrão, por exemplo, no Linux ele irá ficar em **/home/NOME_DO_USUARIO/.dbehave/**.
+
+A configuração é bem simples, basta selecionar a seguinte propriedade:
+
 ```
 behave.regression.type=local
-behave.regression.url=ftp://10.200.232.34/
-behave.regression.user=guest
-behave.regression.password=guest
 ```
 
 ##### Repositório FTP de Imagens
