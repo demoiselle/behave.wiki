@@ -191,3 +191,5 @@ Quando tiro um print screen com o nome "NOME DA CAPTURA QUE APARECERÁ NO RELAT�
 ## Rodando o Teste de Regressão
 
 Mostrar o comando maven e a saída do console e o relatório.
+
+O resultado final será criado na pasta **/target** do seu projeto **dbehave**.
