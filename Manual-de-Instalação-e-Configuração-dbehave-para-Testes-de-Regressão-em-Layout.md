@@ -5,7 +5,25 @@
 3. Projeto **dbehave**
 4. Maven
 
-## Image Magick
+### Java
+
+É necessário ter o Java (JDK) instalado para que o processo funcione, normalmente as máquinas que já rodam o **dbehave** já possuem a versão necessária.
+
+Para verificar se a JDK está instalada corretamente rode o seguinte comando:
+
+```
+java -version
+```
+
+A saída do console deverá ser parecida com esta:
+
+```
+java version "1.6.0_35"
+OpenJDK Runtime Environment (IcedTea6 1.13.7) (6b35-1.13.7-1ubuntu0.12.04.2)
+OpenJDK Server VM (build 23.25-b01, mixed mode)
+```
+
+### Image Magick
 
 Para que o processo de comparação dos layouts funcione corretamente é necessário que a biclioteca Image Magick (http://www.imagemagick.org) seja instalada.
 
