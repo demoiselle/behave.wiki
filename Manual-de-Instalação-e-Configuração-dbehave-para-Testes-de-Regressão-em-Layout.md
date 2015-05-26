@@ -138,6 +138,7 @@ behave.regression.linux1204_Firefox.runner.window.maximize.enabled=true
 
 behave.regression.linux1204_Chrome.runner.screen.type=GoogleChrome
 behave.regression.linux1204_Chrome.runner.window.maximize.enabled=true
+behave.runner.screen.driverPath=/path/do/driver/chrome
 
 behave.regression.windows7_IE9.runner.screen.type=RemoteWeb
 behave.regression.windows7_IE9.runner.window.maximize.enabled=true
