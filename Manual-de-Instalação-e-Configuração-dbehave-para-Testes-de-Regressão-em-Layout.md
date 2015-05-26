@@ -49,22 +49,49 @@ Features: DPC OpenMP
 Delegates (built-in): png x zlib
 ```
 
-#### Projeto **dbehave**
+#### Projeto dbehave
 
-Pre
+O teste de regressão tem como pré requisito inicial um projeto **dbehave** já criado, caso ainda não tenha criado um basta seguir o Roteiro Rápido do manual no seguinte endereço:
 
+http://demoiselle.sourceforge.net/docs/components/behave/reference/lastversion/html/behave-quickstart.html
 
 #### Maven
 
-Pre
+Para que o teste rode corretamente é necessário que a máquina tenha instalado o Maven, para saber se ele esta funcionando corretamente rode o seguinte comando no prompt/terminal:
 
+```
+mvn --version
+```
+
+A saída do console deverá ser algo parecido com o seguinte:
+
+```
+Apache Maven 2.2.1 (rdebian-8)
+Java version: 1.6.0_33
+Java home: /usr/lib/jvm/java-6-serpro-1.6.0.33/jre
+Default locale: pt_BR, platform encoding: UTF-8
+OS name: "linux" version: "3.2.0-58-generic-pae" arch: "i386" Family: "unix"
+```
 
 ## Configuração do Projeto dbehave
 
-Esta sessão descreve como o projeto **dbehave** deve ser configurado para 
+Esta sessão descreve como o projeto **dbehave** deve ser configurado para que o teste de regressão rode.
 
 #### Configurações Básicas
 
+Esta funcionalidade possui basicamente 2 dependências:
+
+1. Passos personalizados para capturar as telas a serem comparadas
+2. Plugin maven que faz as comparações e gera o relatório
+
+Para adicionar os passos personalizados basta adicionar uma nova dependência ao pom.xml como segue abaixo:
+
+```xml
+<dependency><groupId>br.gov.frameworkdemoiselle.component.behave</groupId>
+		<artifactId>demoiselle-behave-regression-step</artifactId>
+		<scope>test</scope>
+</dependency>
+```
 
 #### Repositório Local de Imagens
 
