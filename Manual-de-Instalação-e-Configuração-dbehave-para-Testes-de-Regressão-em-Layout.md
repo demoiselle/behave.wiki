@@ -216,6 +216,7 @@ public void testRegressaoLayout() throws Throwable {
 		eng.addSteps(new MySteps());  // Passos customizados
 		eng.addSteps(new RegressionSteps()); // Passos de captura
 
+		// Roda o teste para o navegador atual selecionado no setCurrentType
 		eng.run();
 	}
 
