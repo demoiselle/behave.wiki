@@ -55,6 +55,8 @@ O teste de regressão tem como pré requisito inicial um projeto **dbehave** já
 
 http://demoiselle.sourceforge.net/docs/components/behave/reference/lastversion/html/behave-quickstart.html
 
+**Importante: esta funcionalidade só esta disponível na versão 1.5.0 ou mais recente.**
+
 #### Maven
 
 Para que o teste rode corretamente é necessário que a máquina tenha instalado o Maven, para saber se ele esta funcionando corretamente rode o seguinte comando no prompt/terminal:
