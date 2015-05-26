@@ -5,7 +5,7 @@
 3. Projeto **dbehave**
 4. Maven
 
-### Java
+#### Java
 
 É necessário ter o Java (JDK) instalado para que o processo funcione, normalmente as máquinas que já rodam o **dbehave** já possuem a versão necessária.
 
@@ -23,7 +23,7 @@ OpenJDK Runtime Environment (IcedTea6 1.13.7) (6b35-1.13.7-1ubuntu0.12.04.2)
 OpenJDK Server VM (build 23.25-b01, mixed mode)
 ```
 
-### Image Magick
+#### Image Magick
 
 Para que o processo de comparação dos layouts funcione corretamente é necessário que a biclioteca Image Magick (http://www.imagemagick.org) seja instalada.
 
@@ -49,10 +49,25 @@ Features: DPC OpenMP
 Delegates (built-in): png x zlib
 ```
 
+#### Projeto **dbehave**
+
+Pre
+
+
+#### Maven
+
+Pre
+
+
 ## Configuração do Projeto dbehave
 
-### Repositório Local de Imagens
+Esta sessão descreve como o projeto **dbehave** deve ser configurado para 
 
-### Repositório FTP de Imagens
+#### Configurações Básicas
+
+
+#### Repositório Local de Imagens
+
+#### Repositório FTP de Imagens
 
 ## Rodando o Teste de Regressão
