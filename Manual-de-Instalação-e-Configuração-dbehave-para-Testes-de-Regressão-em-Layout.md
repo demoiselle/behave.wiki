@@ -102,7 +102,7 @@ E a outra configuração é a inclusão do plugin maven dentro da tag *build/plu
 		<plugin>
 			<groupId>br.gov.frameworkdemoiselle.component.behave</groupId>
 			<artifactId>demoiselle-behave-regression-report</artifactId>
-			<version>1.5.0-SNAPSHOT</version>				
+			<version>1.5.X</version>				
 			<executions>
 				<execution>
 					<phase>test</phase>
