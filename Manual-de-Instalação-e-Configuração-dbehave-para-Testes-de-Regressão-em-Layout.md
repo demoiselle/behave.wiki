@@ -126,8 +126,8 @@ E a outra configuração é a inclusão do plugin maven dentro da tag *build/plu
 
 ```
 behave.regression.enabled=true
-behave.regression.types=windows7_FF,windows7_Chrome,windows7_IE9
-behave.regression.defaultType=windows7_FF
+behave.regression.types=linux1204_Firefox,linux1204_Chrome,windows7_FF,windows7_Chrome,windows7_IE9
+behave.regression.defaultType=linux1204_Firefox
 ```
 
 Configuração dos Navegadores
@@ -135,6 +135,9 @@ Configuração dos Navegadores
 ```
 behave.regression.linux1204_Firefox.runner.screen.type=MozillaFirefox
 behave.regression.linux1204_Firefox.runner.window.maximize.enabled=true
+
+behave.regression.linux1204_Chrome.runner.screen.type=GoogleChrome
+behave.regression.linux1204_Chrome.runner.window.maximize.enabled=true
 
 behave.regression.windows7_IE9.runner.screen.type=RemoteWeb
 behave.regression.windows7_IE9.runner.window.maximize.enabled=true
