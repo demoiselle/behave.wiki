@@ -180,11 +180,17 @@ behave.regression.type=local
 
 #### Adicionando os pontos de comparação
 
-```Gherkin
-Quando tiro um print screen
+Para que as novas frases de captura funcionem é necessário adicionar os passos ao dbehave por meio do seguinte comando:
+
+```java
+BehaveContext.getInstance().addSteps(new RegressionSteps());
 ```
 
+Para que as telas sejam capturadas basta utilizar uma das seguinte frases:
+
 ```Gherkin
+Quando tiro um print screen
+
 Quando tiro um print screen com o nome "NOME DA CAPTURA QUE APARECERÁ NO RELATÓRIO"
 ```
 
