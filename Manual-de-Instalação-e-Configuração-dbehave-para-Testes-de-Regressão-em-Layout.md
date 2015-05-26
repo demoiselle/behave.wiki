@@ -130,7 +130,7 @@ behave.regression.types=linux1204_Firefox,linux1204_Chrome,windows7_FF,windows7_
 behave.regression.defaultType=linux1204_Firefox
 ```
 
-Configuração dos Navegadores
+##### Configuração dos Navegadores
 
 ```
 behave.regression.linux1204_Firefox.runner.screen.type=MozillaFirefox
