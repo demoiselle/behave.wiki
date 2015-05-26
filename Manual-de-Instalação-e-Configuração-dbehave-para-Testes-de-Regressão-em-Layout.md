@@ -175,8 +175,12 @@ behave.regression.password=guest
 
 #### Adicionando os pontos de comparação
 
-```jherkins
+```Gherkin
 Quando tiro um print screen
+```
+
+```Gherkin
+Quando tiro um print screen com o nome "NOME DA CAPTURA QUE APARECERÁ NO RELATÓRIO"
 ```
 
 ## Rodando o Teste de Regressão
