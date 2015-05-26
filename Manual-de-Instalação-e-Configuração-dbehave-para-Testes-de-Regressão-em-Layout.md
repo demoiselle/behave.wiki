@@ -87,9 +87,10 @@ Esta funcionalidade possui basicamente 2 dependências:
 Para adicionar os passos personalizados basta adicionar uma nova dependência ao pom.xml como segue abaixo:
 
 ```xml
-<dependency><groupId>br.gov.frameworkdemoiselle.component.behave</groupId>
-		<artifactId>demoiselle-behave-regression-step</artifactId>
-		<scope>test</scope>
+<dependency>
+	<groupId>br.gov.frameworkdemoiselle.component.behave</groupId>
+	<artifactId>demoiselle-behave-regression-step</artifactId>
+	<scope>test</scope>
 </dependency>
 ```
 
