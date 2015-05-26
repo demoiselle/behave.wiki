@@ -79,12 +79,12 @@ Esta sessão descreve como o projeto **dbehave** deve ser configurado para que o
 
 #### Configurações Básicas
 
-Esta funcionalidade possui basicamente 2 dependências:
+Esta funcionalidade possui basicamente 2 inclusões no *pom.xml*:
 
 1. Passos personalizados para capturar as telas a serem comparadas
 2. Plugin maven que faz as comparações e gera o relatório
 
-Para adicionar os passos personalizados basta adicionar uma nova dependência ao pom.xml como segue abaixo:
+Para adicionar os passos personalizados basta adicionar uma nova dependência ao *pom.xml* na tag *dependencies* como segue abaixo:
 
 ```xml
 <dependency>
@@ -94,8 +94,36 @@ Para adicionar os passos personalizados basta adicionar uma nova dependência ao
 </dependency>
 ```
 
+E a outra configuração é a inclusão do plugin maven dentro da tag *build/plugins* como abaixo:
+
+```xml
+<build>
+	<plugins>
+		<plugin>
+			<groupId>br.gov.frameworkdemoiselle.component.behave</groupId>
+			<artifactId>demoiselle-behave-regression-report</artifactId>
+			<version>1.5.0-SNAPSHOT</version>				
+			<executions>
+				<execution>
+					<phase>test</phase>
+					<goals>
+						<goal>regression</goal>
+					</goals>
+				</execution>
+			</executions>
+		</plugin>
+	</plugins>
+</build>
+```
+
 #### Repositório Local de Imagens
 
 #### Repositório FTP de Imagens
 
+#### Adicionando os pontos de comparação
+
+FRASES!
+
 ## Rodando o Teste de Regressão
+
+Mostrar o comando maven e a saída do console e o relatório.
