@@ -1,2 +1,2 @@
-Ao executar o dbehave pelo cmd do windows observa-se a quebra de acentuação. Na verdade não há problema de encoding do dbehave no windows, a questão está no cmd que não está configuração por padrão a exibir caracteres UTF-8. Para resolver recomendo o tutorial a seguir:
-http://victor.nogueira.in/2012/05/como-exibir-caracteres-especiais-utf-8-no-cmd-do-windows/
+Ao executar o dbehave pelo cmd do windows observa-se a quebra de acentuação. No entanto não há problema de encoding do dbehave no windows, a questão está no cmd que não vem configurado por padrão a exibir caracteres UTF-8.
+Para solucionar a questão recomendo o tutorial a seguir: http://victor.nogueira.in/2012/05/como-exibir-caracteres-especiais-utf-8-no-cmd-do-windows/
