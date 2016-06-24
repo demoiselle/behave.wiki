@@ -1,4 +1,5 @@
-Problema: Em um projeto específico, notei que a utilização de uma implementação em JavaScript para mover / dar scroll, na verdade não funcionava muito bem em algumas situações.
+**Problema:**
+Em um projeto específico, notei que a utilização de uma implementação em JavaScript para mover / dar scroll, na verdade não funcionava muito bem em algumas situações.
 
 **Procuro utilizar o método moveToElement da classe Actions do selenium**, da seguinte forma:
 
