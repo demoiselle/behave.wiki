@@ -8,18 +8,21 @@ ambos arquivos podem ser encontrados na [página do framework Selenium](http://w
 2) Descompactar arquivos e criar um arquivo batch (.bat) para que seja iniciado o servidor no Windows (pois o eclipse controlará o navegador IE remotamente, em outra máquina (a VM) tendo esse servidor citado acima intermediando a execução).
 O comando no arquivo .bat deve ser o seguinte:
 
-<code>java -Dwebdriver.ie.driver=C:\caminho\IEDriverServer.exe -jar C:\caminho\selenium-server-standalone-2.43.1.jar</code>
+    java -Dwebdriver.ie.driver=C:\caminho\IEDriverServer.exe -jar C:\caminho\selenium-server-standalone-2.43.1.jar
 
-Substituir o termo "caminho" pelo caminho da pasta onde descompactou os arquivos do passo 1...
+Substituir o termo "caminho" pelo caminho da pasta onde descompactou os arquivos do passo 1, e claro, o número da versão pelas respectivas, no nome do arquivo, se houver...
 
 3) Configurações dentro do behave.properties:
-#Windows / Internet Explorer
-############################
-# Atenção: Alguns testes necessitam que o foco do mouse fique na VM do Windows, e que repouse o ponteiro de preferência na aba da aplicação
-# / área da barra de título do I.E. (importante que não seja na área da aplicação para não influenciar os testes).
-# Verificou-se que alguns testes não executavam sem este foco do mouse na VM, e o navegador ficava piscando sem parar e os testes falhando.
-#behave.runner.screen.type=RemoteWeb
-#behave.runner.screen.remote.name=InternetExplorer
-#behave.runner.screen.remote.url=http://10.20.30.40:4444/wd/hub
+
+    #Windows / Internet Explorer
+    ############################
+    # Atenção: Alguns testes necessitam que o foco do mouse fique na VM do Windows, e que repouse o ponteiro de preferência na aba da aplicação
+    # / área da barra de título do I.E. (importante que não seja na área da aplicação para não influenciar os testes).
+    # Verificou-se que alguns testes não executavam sem este foco do mouse na VM, e o navegador ficava piscando sem parar e os testes falhando.
+    #behave.runner.screen.type=RemoteWeb
+    #behave.runner.screen.remote.name=InternetExplorer
+    #behave.runner.screen.remote.url=http://10.20.30.40:4444/wd/hub
 
 Onde: 10.20.30.40 => Colocar o número do endereço IP da VM do Windows.
+
+A princípio, deve funcionar, acredito que não reste mais nada a não ser rodar os testes.
