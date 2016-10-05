@@ -26,3 +26,23 @@ Substituir o termo "caminho" pelo caminho da pasta onde descompactou os arquivos
 Onde: 10.20.30.40 => Colocar o número do endereço IP da VM do Windows.
 
 A princípio, deve funcionar, acredito que não reste mais nada a não ser rodar os testes.
+
+
+
+Indo um pouco além do escopo deste artigo (que trata do navegador IE), listarei aqui também as configurações que utilizo para os outros navegadores, caso possa ajudar alguém:
+##Ubuntu / Chrome
+##(funcionou com o Chrome 46)
+#############################
+#behave.runner.screen.type=GoogleChrome
+#behave.runner.screen.driverPath=/caminho/chromedriver2.20
+#behave.runner.window.maximize.enabled=true
+
+#Ubuntu / Chromium
+#(funcionou com o Chromium 37)
+##############################
+behave.runner.screen.type=GoogleChrome
+behave.runner.screen.driverPath=/caminho/chromedriver2.12
+behave.runner.screen.binaryPath=/usr/bin/chromium-browser
+behave.runner.profile.enabled=true
+behave.runner.screen.profilePath=/caminho/ProfileDBehave
+behave.runner.window.maximize.enabled=true
