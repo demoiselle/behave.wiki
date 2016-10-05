@@ -30,6 +30,7 @@ A princípio, deve funcionar, acredito que não reste mais nada a não ser rodar
 
 
 Indo um pouco além do escopo deste artigo (que trata do navegador IE), listarei aqui também as configurações que utilizo para os outros navegadores, caso possa ajudar alguém:
+
     ##Ubuntu / Chrome
     ##(funcionou com o Chrome 46)
     #############################
