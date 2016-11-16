@@ -1,5 +1,3 @@
-# Problemas Comuns
-
 ## Utilização com dois monitores
 
 ## Versões do Java
