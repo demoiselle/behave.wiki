@@ -4,6 +4,4 @@
 
 ## Versões do Java
 
-## Demora na execução (utilização de execução paralela)
-
-## Frames e iFrames
+Por padrão iremos utilizar a versão **1.6** do Java para compilar o DBehave apesar de existirem algumas melhorias nas novas versões iremos mantê-la por questões de compatibilidade.
