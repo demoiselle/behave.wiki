@@ -19,7 +19,7 @@ git clone git@github.com:demoiselle/behave.git
 
 * Agora temos um projeto **behave** no Eclipse. Apenas um projeto foi selecionado, mas ao final da importação a estrutura de projetos maven devem estar conforme a imagem abaixo. O [Working Set](http://help.eclipse.org/juno/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Fconcepts%2Fcworkset.htm) _Demoiselle Behave_ foi criado para agrupar todos os projetos referentes ao mesmo assunto. Sua criação não é obrigatória: 
 
-![Projetos Maven importados do DBehave](https://github.com/mfdeveloper/behave/blob/master/sample/images/eclipse-behave-maven-projects.png)
+![Projetos Maven importados do DBehave](https://raw.githubusercontent.com/demoiselle/behave/gh-pages/images/wiki/eclipse-behave-maven-projects.png)
 
 * Dentro do projeto **behave**, existe uma pasta chamada **_samples_** contendo exemplos de vários tipos de elementos. Agora, importe o projeto **behave/sample/mix** da mesma forma que foi descrita no passo anterior.
 
@@ -73,11 +73,11 @@ br.gov.frameworkdemoiselle.behave.runner.webdriver.ui.WebAutoComplete
 ```
 A criação deste arquivo utiliza o conceito de SPI no framework. Para cada interface existe um arquivo que indica que implementação sera escolhida para cada interface. A imagem abaixo ilustra o arquivo criado:
 
-![SPI files](https://github.com/mfdeveloper/behave/blob/master/sample/images/eclipse-spi-autocomplete.png)
+![SPI files](https://raw.githubusercontent.com/demoiselle/behave/gh-pages/images/wiki/eclipse-spi-autocomplete.png)
 
 * Agora utilize o **maven** para gerar a implementação do SPI. Para isso, execute o comando `maven clean package` através da linha de comando, acessando o diretório correspondente ao projeto **demoiselle-behave-runner-webdriver**, ou crie e execute uma configuração de execução no eclipse. Para isso, clique com o botão direito em cima do projeto **demoiselle-behave-runner-webdriver**, `Run as => Maven build`. Será exibida uma caixa de diálogo. Preencha o campo `Goals` conforme a imagem abaixo:
 
-![Configuração de Execução Maven](https://github.com/mfdeveloper/behave/blob/master/sample/images/eclipse-behaverunner-maven.png)
+![Configuração de Execução Maven](https://raw.githubusercontent.com/demoiselle/behave/gh-pages/images/wiki/eclipse-behaverunner-maven.png)
 
 * Verifique se na aba `Console` do eclipse ocorrerá algum erro de dependência. Caso ocorra, repita o mesmo processo com os projetos do qual este depende.
 
