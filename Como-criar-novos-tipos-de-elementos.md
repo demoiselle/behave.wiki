@@ -15,7 +15,7 @@ git clone git@github.com:demoiselle/behave.git
 
 * Abra a sua IDE de preferência (sugerimos o **Eclipse**) e importe o repositório anteriormente clonado como um projeto maven, conforme a imagem abaixo:
 
-![Importar DBehave para um projeto Maven](https://github.com/mfdeveloper/behave/blob/master/sample/images/eclipse-behave-maven-import.png)
+![Importar DBehave para um projeto Maven](https://github.com/demoiselle/behave/tree/gh-pages/images/wiki/eclipse-behave-maven-import.png)
 
 * Agora temos um projeto **behave** no Eclipse. Apenas um projeto foi selecionado, mas ao final da importação a estrutura de projetos maven devem estar conforme a imagem abaixo. O [Working Set](http://help.eclipse.org/juno/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Fconcepts%2Fcworkset.htm) _Demoiselle Behave_ foi criado para agrupar todos os projetos referentes ao mesmo assunto. Sua criação não é obrigatória: 
 
