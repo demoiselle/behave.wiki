@@ -8,7 +8,7 @@ Os testes foram feitos com base nos seguintes parâmetros:
 |                               | Firefox 12  | Firefox 27.0.1  | Chrome 33       | Internet Explorer 8 |
 | -------------                 |-------------|-------------    | -----           |             --------|
 | Driver Default                |Testado (OK) |Testado (OK)     |-                | -                   |
-| Chrome Driver 2.29            |-            |-                |Testado (OK)     | -                   |
+| Chrome Driver 2.9             |-            |-                |Testado (OK)     | -                   |
 | Internet Explorer Driver 2.33 |-            |-                |-                | Testado (OK)        |
 
 ### Ubuntu Linux 10.04 (32-bits)
@@ -16,7 +16,7 @@ Os testes foram feitos com base nos seguintes parâmetros:
 |                    | Firefox 10.0.5|Chrome 27        |Chromium 25      | 
 | -------------      |-------------  |-----            |-----            | 
 | Driver Default     | Testado (OK)  | -               | -               | 
-| Chrome Driver 2.26 |         -     |Testado (OK)     |Testado (OK)     |
+| Chrome Driver 2.6  |         -     |Testado (OK)     |Testado (OK)     |
 
 ***
 **Comentários Importantes**
@@ -28,14 +28,14 @@ Os testes foram feitos com base nos seguintes parâmetros:
 |                    | Firefox 27.0.1 | Firefox 29.0 | Chrome 27   | 
 | -------------      |-------------   |-------------   | -----       | 
 | Driver Default     |Testado (OK)    |Testado (OK)    | -           | 
-| Chrome Driver 2.29 |-               |-               |Testado (OK) |
+| Chrome Driver 2.9  |-               |-               |Testado (OK) |
 
 ### Windows 7 (64-bits)
 
 |                                         | Firefox 10.0.5 | Firefox 17.0.2 | Chrome 33   | Internet Explorer 8 | Internet Explorer 9 | Internet Explorer 10 | Internet Explorer 11 |   
 | -------------                           |-------------   |-------------   | -----       |             --------|             --------|             --------|             --------| 
 | Driver Default                          |Testado (OK)    |Testado (OK)    | -           | -                   | -                   | -                   | -                   |
-| Chrome Driver 2.29 (32-bits)            |-               |-               |Testado (OK) | -                   | -                   | -                   | -                   |
+| Chrome Driver 2.9  (32-bits)            |-               |-               |Testado (OK) | -                   | -                   | -                   | -                   |
 | Internet Explorer Driver 2.40 (32-bits) |-               |-               |-            | Testado (OK)        | Testado (OK)        | Testado (OK)        | Testado (OK)        |
 | Internet Explorer Driver 2.40 (64-bits) |-               |-               |-            | Testado (OK)        | Testado (OK)        | Testado (OK)        | Testado (OK)        |
 
