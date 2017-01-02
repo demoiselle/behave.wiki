@@ -24,3 +24,7 @@ Ao utilizar a frase `[Então] será exibido "< texto >"` o teste deverá procura
 ## Problema atual
 
 * Em casos em que o código fonte é muito grande o selenium demora para trazer o texto todo para verificação, gerando lentidão no passo.
+
+## Solução de Contorno Atual
+
+* Utilizar a frase `[Então] será exibido na "< nome do elemento >" o valor "< valor >"` para verificar o texto especificamente em um elemento
