@@ -40,7 +40,7 @@ Para verificar a situação basta colocar o teste em modo **debug** utilizando a
 Após colocar em modo **debug** execute o teste e verifique que aparecerá no log o seguinte texto:
 
 ```console
-11:15:51,471 DEBUG (pool-1-thread-1) [WebBase]: O tamanho do texto analizado é de [1894]
+DEBUG (000) [WebBase]: O tamanho do texto analizado é de [1894]
 ```
 
 > O valor é exibido em bytes.
