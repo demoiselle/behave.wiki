@@ -27,8 +27,20 @@ Hoje a implementação utilizad o getText (implementação nativa do Selenium/We
 
 ## Problema atual
 
-* Em casos em que o código fonte é muito grande o selenium demora para trazer o texto todo para verificação, gerando lentidão no passo.
+Em casos em que o código fonte é muito grande o selenium demora para trazer o texto todo para verificação, gerando lentidão no passo.
 
 ## Solução de Contorno Atual
 
-* Utilizar a frase `[Então] será exibido na "< nome do elemento >" o valor "< valor >"` para verificar o texto especificamente em um elemento
+Utilizar a frase `[Então] será exibido na "< nome do elemento >" o valor "< valor >"` para verificar o texto especificamente em um elemento
+
+## Verificações
+
+Para verificar a situação basta colocar o teste em modo **debug** utilizando a versão **1.5.2** (https://github.com/demoiselle/behave/wiki/Como-colocar-o-teste-em-modo-DEBUG). 
+
+Após colocar em modo **debug** execute o teste e verifique que aparecerá no log o seguinte texto:
+
+```console
+11:15:51,471 DEBUG (pool-1-thread-1) [WebBase]: O tamanho do texto analizado é de [1894]
+```
+
+> O valor é exibido em bytes.
