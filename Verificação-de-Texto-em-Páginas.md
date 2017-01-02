@@ -2,7 +2,11 @@
 
 Ao utilizar a frase `[Então] será exibido "< texto >"` o teste deverá procurar em toda a página (inclusve no título e textos fora da tag body.
 
-## Importante
+## Implementaçao Atual
+
+Hoje a implementação utilizad o getText (implementação nativa do Selenium/Webdriver) para pegar o texto e depois faz uma verificação. Tudo isso dentro de um controle de timeout implementado manualmente.
+
+## Alternativas
 
 * A técnica utilizada pelo @ttperes é muito mais rápida, pois utiliza XPath para verificar se o texto existe, contudo não conseguimos fazer com que o XPath encontrasse o texto dentro de uma tag que esta dentro da tag, por exemplo:
 
