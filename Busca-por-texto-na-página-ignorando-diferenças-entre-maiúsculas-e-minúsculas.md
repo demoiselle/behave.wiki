@@ -7,7 +7,7 @@ No meu caso atende, e se em algum momento eu precisar de uma comparação case s
 Para isto, no meu MySteps adicionei os seguintes métodos:
 
 	@Override
-	@Then(value = "será exibido \"$text\"", priority = 0)
+	@Then("será exibido \"$text\"")
 	public void textVisible(String text) {
 		// Element screen = runner.getScreen();
 		text = DataProviderUtil.replaceValue(text);
