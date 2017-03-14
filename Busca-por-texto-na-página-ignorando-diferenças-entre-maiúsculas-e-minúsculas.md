@@ -4,9 +4,9 @@ Basicamente apenas comparei o texto e o conteúdo utilizando o método toLowerCa
 
 No meu caso atende, e se em algum momento eu precisar de uma comparação case sensitive, posso acessar a original do CommonSteps ou criar uma cópia deste método onde mencione considerar o case, mas não devo precisar neste projeto.
 
-[Para evitar algum atraso na performance, só verifico o texto passando para lowercase caso não encontre, pois a maioria dos casos no projeto não ocorrem diferenças de Case.]
+[Prevendo algum possível atraso na performance (mas que não chegou a se manifestar), só verifico o texto passando para lowercase caso não encontre antes sem alterar o case. Já que a maioria dos casos no projeto não ocorrem diferenças de Case, isso deve resolver e minimizar impactos na performance.]
 
-Para isto, no meu MySteps adicionei os seguintes métodos:
+Enfim, no meu MySteps adicionei os seguintes métodos:
 
 	@Override
 	@Then("será exibido \"$text\"")
