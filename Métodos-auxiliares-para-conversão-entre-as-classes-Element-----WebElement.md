@@ -1,4 +1,4 @@
-Bom, não sei se há forma mais simples de conversão entre objetos Element e WebElement, ou mesmo se não é necessário isto, mas eu acabo precisando convertê-los para utilizar algum método que um deles tenha e outro não, como o findElements do WebElement ou o getText do Element.
+Bom, não sei se há forma mais simples de conversão entre objetos Element e WebElement, ou mesmo se não é necessário isto, mas eu acabo precisando convertê-los para utilizar algum método que um deles tenha e outro não, como o sendKeys do WebElement ou o waitTextNotInElement do Element.
 
 Pode ser que eu esteja com essa necessidade por algum desconhecimento, se for o caso, por favor, podem deixar comentários abaixo, se possível, mas de qualquer forma, por ora esses métodos têm me auxiliado ao escrever as histórias e frases do DBehave para os meus projetos:
 
