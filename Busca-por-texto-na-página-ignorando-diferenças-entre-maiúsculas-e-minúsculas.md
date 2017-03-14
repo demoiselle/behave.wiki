@@ -70,7 +70,7 @@ Para isto, no meu MySteps adicionei os seguintes métodos:
 							log.debug("O tamanho do texto analizado é de ["
 									+ textHtml.length() + "]");
 
-	if (textHtml.contains(text)) {
+							if (textHtml.contains(text)) {
 								// log.debug("Encontrou o texto [" + text +
 								// "] na página utilizando os frames");
 								found = true;
