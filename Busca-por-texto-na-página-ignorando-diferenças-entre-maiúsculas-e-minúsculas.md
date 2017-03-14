@@ -1,6 +1,8 @@
 Eu não costumo precisar buscar textos na página diferenciando maiúsculas de minúsculas, portanto, no meu projeto estou sobreescrevendo a frase "Então será exibido 'texto'" para tornar case insensitive (pois já tive problemas de aparentemente não encontrar textos, mas se tratava da frase ser case sensitive).
 
-Basicamente apenas passei o texto e o conteúdo para lowercase, e também alterei a prioridade da frase para que seja utilizada ao invés da frase padrão do framework.
+Basicamente apenas comparei o texto e o conteúdo utilizando o método toLowerCase() da classe String, e a frase com a annotation @Override acaba sendo utilizada, ao invés da frase padrão do DBehave.
+
+No meu caso atende, e se em algum momento eu precisar de uma comparação case sensitive, posso acessar a original do CommonSteps ou criar uma cópia deste método onde mencione considerar o case, mas não devo precisar neste projeto.
 
 Para isto, no meu MySteps adicionei os seguintes métodos:
 
@@ -105,3 +107,6 @@ Para isto, no meu MySteps adicionei os seguintes métodos:
 			}
 		}
 	}
+
+
+Quaisquer dicas ou palpites, por favor, deixem um comentário!!!
