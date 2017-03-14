@@ -9,7 +9,6 @@ Para isto, no meu MySteps adicionei os seguintes métodos:
 	@Override
 	@Then("será exibido \"$text\"")
 	public void textVisible(String text) {
-		// Element screen = runner.getScreen();
 		text = DataProviderUtil.replaceValue(text);
 		waitVisibleText_caseInsensitive(text);
 	}
