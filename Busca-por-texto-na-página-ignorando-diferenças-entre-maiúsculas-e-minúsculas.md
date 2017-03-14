@@ -4,6 +4,8 @@ Basicamente apenas comparei o texto e o conteúdo utilizando o método toLowerCa
 
 No meu caso atende, e se em algum momento eu precisar de uma comparação case sensitive, posso acessar a original do CommonSteps ou criar uma cópia deste método onde mencione considerar o case, mas não devo precisar neste projeto.
 
+[Para evitar algum atraso na performance, só verifico o texto passando para lowercase caso não encontre, pois a maioria dos casos no projeto não ocorrem diferenças de Case.]
+
 Para isto, no meu MySteps adicionei os seguintes métodos:
 
 	@Override
@@ -77,6 +79,8 @@ Para isto, no meu MySteps adicionei os seguintes métodos:
 								break;
 							} else if (textHtml.toLowerCase().contains(
 									text.toLowerCase())) {
+								// log.debug("Encontrou o texto [" + text +
+								// "] na página utilizando os frames");
 								found = true;
 								break;
 							}
