@@ -6,7 +6,7 @@ No meu caso atende, e se em algum momento eu precisar de uma comparação case s
 
 [Prevendo algum possível atraso na performance (mas que não chegou a se manifestar), só verifico o texto passando para lowercase caso não encontre antes sem alterar o case. Já que a maioria dos casos no projeto não ocorrem diferenças de Case, isso deve resolver e minimizar impactos na performance.]
 
-Enfim, no meu MySteps adicionei os seguintes métodos:
+Enfim, no meu MySteps adicionei os dois métodos abaixo:
 
 	@Override
 	@Then("será exibido \"$text\"")
