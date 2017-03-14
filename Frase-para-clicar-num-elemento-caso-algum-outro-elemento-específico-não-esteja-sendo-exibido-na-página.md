@@ -58,3 +58,7 @@ e, no meu MySteps.java:
 		}
 
 	}
+
+
+OBS: Utilizei alguns métodos como getElement e getWebElement que não são do framework, mas podem ser encontrados nesta wiki:
+[Métodos auxiliares para conversão entre as classes Element WebElement](https://github.com/demoiselle/behave/wiki/M%C3%A9todos-auxiliares-para-convers%C3%A3o-entre-as-classes-Element-----WebElement)
